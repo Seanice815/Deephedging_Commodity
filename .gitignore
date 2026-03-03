@@ -1,0 +1,24 @@
+.DS_Store
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and outputs
+market_data.csv
+market_data*.csv
+data/
+checkpoints/
+outputs/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+
